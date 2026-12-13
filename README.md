@@ -1,2 +1,8 @@
 # cf-terraform-kit
-postgres &amp; ruby. into home automation.
+
+Cf Terraform Kit — ml experiments i tinker with.
+
+## stack
+
+`flask`, `linux`, `typescript`, `k8s`
+
